@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="36" fill="#E7EBE1"/><path d="M51 49H97L145 97 97 145 51 99Z" fill="none" stroke="#59664D" stroke-width="5.5" stroke-linejoin="round"/><circle cx="74" cy="72" r="7" fill="none" stroke="#59664D" stroke-width="5"/><path d="M83 103l23-23m-13 33 23-23m-13 33 23-23" stroke="#AD795D" stroke-width="4.5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Etiqueta de preço">
+<rect width="512" height="512" fill="#e7ebe1"/>
+<g transform="rotate(-32 256 256)">
+<path d="M171 211Q171 201 180 192L229 147Q235 141 244 141H268Q277 141 283 147L332 192Q341 201 341 211V365Q341 383 323 383H189Q171 383 171 365Z M256 174a12 12 0 1 0 0 24a12 12 0 1 0 0-24Z" fill="#b8785e" fill-rule="evenodd"/>
+<path d="M256 184C238 157 229 126 245 111C267 91 288 112 279 133" fill="none" stroke="#687e8c" stroke-width="11" stroke-linecap="round"/>
+</g>
+</svg>
