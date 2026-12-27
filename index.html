@@ -44,4 +44,20 @@ dialog{box-shadow:0 16px 50px #402b2533}dialog::backdrop{background:#2f314280}.a
 @media(max-width:365px){.shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.shelf-img{transition:none}}
 
-</style></head><body><section id="gate" class="panel auth"><img src="icon.svg?v=5" alt=""><h1>Etiqueta</h1><p class="muted">Compras, desejos e consumo. Entre com a mesma conta dos seus aplicativos.</p><form id="login"><label for="email">E-mail</label><input id="email" type="email" required autocomplete="username"><label for="password">Senha</label><input id="password" type="password" required autocomplete="current-password"><button class="primary">Entrar</button></form><p id="loginStatus" class="muted" role="status"></p></section><div id="app" class="wrap hidden"><header class="header"><div class="brand"><img src="icon.svg?v=5" alt=""><div><b>Etiqueta</b><small>COMPRAS & CONSUMO</small></div></div><nav id="nav"></nav></header><div class="row between"><h1 id="heading"></h1><span id="status" role="status"></span></div><main id="main"></main></div><dialog id="modal"></dialog><div id="toast" class="hidden" role="status"></div><script type="module" src="app.js?v=11"></script></body></html>
+
+/* Recortes encostados na face superior da madeira, sem cartões de fundo nas imagens. */
+.shelf-section{background:#f7eddb;border-color:#b89370;box-shadow:0 12px 26px #6c48241b}
+.shelf-grid{border-inline:7px solid #c7a17a;background:#f4e6d1}
+.shelf-display{height:178px;align-items:flex-end;justify-content:center;padding:15px 9px 13px;background:linear-gradient(180deg,#6e4a2719 0,#f4e6d1 12%,#f8efdf 76%,#e4c9a5 100%)}
+.shelf-display:hover{background:linear-gradient(180deg,#6e4a2719 0,#f4e6d1 12%,#f6e9d7 76%,#e4c9a5 100%)}
+.shelf-display::before{content:"";position:absolute;z-index:0;width:66%;height:12px;left:17%;bottom:11px;background:radial-gradient(ellipse,#563b2760 0,transparent 73%);pointer-events:none}
+.shelf-display::after{height:14px;bottom:0;background:linear-gradient(180deg,#e7cda5 0,#d2ae81 19%,#b88453 24%,#c49969 65%,#9b6c45 100%);box-shadow:0 5px 7px #62422438;border-bottom:2px solid #95653e}
+.shelf-img{display:block;flex:0 1 auto;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:50% 100%;align-self:flex-end;transform-origin:50% 100%;filter:drop-shadow(1px 2px 2px #664b3338);position:relative;z-index:1}
+.shelf-img.shelf-raw{mix-blend-mode:multiply}
+.shelf-img.shelf-cutout{mix-blend-mode:normal}
+.shelf-display:hover .shelf-img{transform:scale(1.035)}
+.shelf-info{background:#fff8ee;min-height:96px;border-bottom:1px solid #dbc6aa}
+@media(max-width:900px){.shelf-display{height:156px}}
+@media(max-width:620px){.shelf-grid{border-inline-width:4px}.shelf-display{height:142px;padding:12px 6px 13px}.shelf-info{padding:8px 5px 10px}.shelf-display::after{height:13px}}
+
+</style></head><body><section id="gate" class="panel auth"><img src="icon.svg?v=5" alt=""><h1>Etiqueta</h1><p class="muted">Compras, desejos e consumo. Entre com a mesma conta dos seus aplicativos.</p><form id="login"><label for="email">E-mail</label><input id="email" type="email" required autocomplete="username"><label for="password">Senha</label><input id="password" type="password" required autocomplete="current-password"><button class="primary">Entrar</button></form><p id="loginStatus" class="muted" role="status"></p></section><div id="app" class="wrap hidden"><header class="header"><div class="brand"><img src="icon.svg?v=5" alt=""><div><b>Etiqueta</b><small>COMPRAS & CONSUMO</small></div></div><nav id="nav"></nav></header><div class="row between"><h1 id="heading"></h1><span id="status" role="status"></span></div><main id="main"></main></div><dialog id="modal"></dialog><div id="toast" class="hidden" role="status"></div><script type="module" src="app.js?v=12"></script></body></html>
